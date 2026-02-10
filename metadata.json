@@ -1,0 +1,5 @@
+{
+  "name": "InstaNotif Simulator",
+  "description": "A simulation of an iOS lock screen with intelligent, dynamic Instagram-style notifications powered by Gemini.",
+  "requestFramePermissions": []
+}
